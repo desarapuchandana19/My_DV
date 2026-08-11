@@ -393,7 +393,7 @@ endmodule        */
     d1=new[x];
     foreach(d1[i])
       begin
-      d1[i]=i*3;
+	d1[i]=i*3;
       end
 //      return d1;
   endfunction
