@@ -436,3 +436,12 @@ endmodule           */
         end
     end
 endmodule           */
+
+module halfadder(
+	input a,b,ouput sum,carry);
+	assign sum=a^b;
+	assign carry=a&b;
+endmodule
+
+
+	
