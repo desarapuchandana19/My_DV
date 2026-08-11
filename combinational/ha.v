@@ -5,3 +5,7 @@ assign sum=a^b;
 assign carry=a&b;
 endmodule
 
+module ha_tb();
+endmodule
+
+
