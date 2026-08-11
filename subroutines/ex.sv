@@ -1,4 +1,4 @@
-/*module test;
+module test;
   int total;
   task add(input int a,b,output int c);
     c=a+b;
@@ -8,7 +8,7 @@
       add(10,20,total);
       $display("total_value=%0d",total);
     end
-endmodule    */ 
+endmodule     
 
 /*module test;
   function int maxmum(input int a,b);
