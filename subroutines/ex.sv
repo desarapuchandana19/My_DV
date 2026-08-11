@@ -10,7 +10,7 @@ module test;
     end
 endmodule     
 
-/*module test;
+module test;
   function int maxmum(input int a,b);
     if(a>b)
       return a;
@@ -21,7 +21,7 @@ endmodule
     begin
       $display("%0d",maxmum(10,20));
     end
-endmodule     */  
+endmodule      
 
 /*module test;
   function int mul(input int a,b);
